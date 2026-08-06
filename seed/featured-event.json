@@ -1,0 +1,119 @@
+{
+  "apiId": "evt-3eXBFN9K6eBgvIb",
+  "slug": "ai-startup-pitch",
+  "url": "https://luma.com/ai-startup-pitch",
+  "name": "AI Startup Pitch Night with Early Stage Investors",
+  "startAt": "2026-08-06T00:00:00.000Z",
+  "endAt": "2026-08-06T03:30:00.000Z",
+  "timezone": "America/Los_Angeles",
+  "coverUrl": "https://images.lumacdn.com/uploads/wu/cabb0047-22bd-45ce-a40c-5d13371ca802.png",
+  "geo": {
+    "city": "San Francisco",
+    "type": "google",
+    "region": "California",
+    "address": "AWS Builder Loft",
+    "country": "United States",
+    "place_id": "ChIJYU1rSACBhYAR8gX_suu-tiA",
+    "localized": null,
+    "city_state": "San Francisco, CA",
+    "description": "",
+    "sublocality": "Financial District",
+    "country_code": "US",
+    "full_address": "AWS Builder Loft, 525 Market St, Courtyard Entrance, 525 Market St, San Francisco, CA 94105, USA",
+    "region_short": "CA",
+    "short_address": "525 Market St, Courtyard Entrance, 525 Market St, San Francisco",
+    "apple_maps_place_id": "I878B8BA4F4614156",
+    "mode": "shown"
+  },
+  "guestCount": 384,
+  "showGuestList": true,
+  "ticketTypes": [
+    {
+      "name": "Standard",
+      "numGuests": 356
+    },
+    {
+      "name": "Investor",
+      "numGuests": 28
+    }
+  ],
+  "hosts": [
+    {
+      "name": "Walnut AI",
+      "bio": "",
+      "avatarUrl": "https://images.lumacdn.com/avatars/0n/e87e4b24-7cd8-4e2b-928d-287206fd71bc.png",
+      "linkedin": "/company/iwalnut-ai"
+    },
+    {
+      "name": "AWS Builder Loft",
+      "bio": "Please note: Luma registrations are not valid at Check-in. \nRegister here: https://builder.aws.com/connect/events/builder-loft",
+      "avatarUrl": "https://images.lumacdn.com/avatars/po/935e46d4-ea88-4f9f-b126-5991118e5465.png",
+      "linkedin": ""
+    },
+    {
+      "name": "Nicole",
+      "bio": "",
+      "avatarUrl": "https://images.lumacdn.com/avatars/yr/7d499eb4-aede-4738-83f7-e34f7c1712aa.jpg",
+      "linkedin": "/in/ni-huang"
+    },
+    {
+      "name": "David Shao",
+      "bio": "",
+      "avatarUrl": "https://images.lumacdn.com/avatars/nn/a7b9019b-99fc-4995-a914-efa0f9aca969.jpg",
+      "linkedin": "/in/davidhhshao"
+    },
+    {
+      "name": "Sahar Mor (Bond AI)",
+      "bio": "-> Running Bond AI - 130k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe",
+      "avatarUrl": "https://images.lumacdn.com/uploads/16/a9dbf3fd-774f-4690-b2f1-4686bdad6415.png",
+      "linkedin": "/in/sahar-mor"
+    }
+  ],
+  "featuredGuests": [
+    {
+      "name": "Harini Narendra",
+      "avatarUrl": "https://images.lumacdn.com/uploads/db/daaa8d88-5521-4cd3-9639-12bf710b3f73.jpg"
+    },
+    {
+      "name": "John Komarnicki",
+      "avatarUrl": "https://images.lumacdn.com/uploads/iq/b2c5e1a4-a59e-4108-b3f3-de5bb1bbcd10.jpg"
+    },
+    {
+      "name": "Aaron Ramirez",
+      "avatarUrl": "https://images.lumacdn.com/avatars/54/96a6291f-d730-4f24-8ccf-f9116f4942be.jpg"
+    },
+    {
+      "name": "Yehor Ivanenko",
+      "avatarUrl": "https://images.lumacdn.com/uploads/79/24464d64-248f-4df9-b81c-42d28d13c10c.jpg"
+    },
+    {
+      "name": "Krishan Govindan",
+      "avatarUrl": "https://images.lumacdn.com/avatars/o8/69772487-4f2f-4397-8374-ed24334bc449.jpg"
+    },
+    {
+      "name": "Kashish Syed",
+      "avatarUrl": "https://images.lumacdn.com/uploads/gp/a8a48ecc-036b-4349-850e-765be683b2ee.jpg"
+    },
+    {
+      "name": "Chiradeep Debnath",
+      "avatarUrl": "https://images.lumacdn.com/uploads/zz/74f00ba7-67c2-4f3c-ae58-b312e61da5a8.jpg"
+    },
+    {
+      "name": "Fiona Wu",
+      "avatarUrl": "https://images.lumacdn.com/avatars/8e/59bc02ab-fc2d-4666-9dc2-d3855b432a21"
+    },
+    {
+      "name": "Kewin Szlezingier",
+      "avatarUrl": "https://images.lumacdn.com/uploads/m3/ef51bb7b-9eee-4784-8f7c-f1af468f07a0.jpg"
+    },
+    {
+      "name": "Samantha Brown",
+      "avatarUrl": "https://images.lumacdn.com/avatars/gc/5119e777-71c8-4099-99bc-dba979ef126d.jpg"
+    }
+  ],
+  "calendar": {
+    "name": "Walnut Salon",
+    "apiId": "cal-YChZl5WgaDa8vSw"
+  },
+  "fetchedAt": "2026-08-05T00:00:00Z"
+}
