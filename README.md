@@ -2,7 +2,7 @@
 <h1>🥜 Nutcracker</h1>
 <p><strong>The open-source networking agent — find who to coffee chat with, and never upload your rolodex.</strong></p>
 <p>A free, local-first alternative to <a href="https://walnut.ai">Walnut AI</a> (invite-only). No invite, no account, no cloud: your contacts live in your browser and nowhere else.</p>
-<img src="docs/img/hero.png" width="720" alt="Nutcracker dashboard with the Coffee Chat Radar">
+<img src="docs/img/hero.png" width="720" alt="Nutcracker mapping the AI Startup Pitch Night room">
 </div>
 
 ---
@@ -64,7 +64,7 @@ npm run dev
 ## Tech notes
 
 - Vite + React 18 + TypeScript, Tailwind v4, Dexie (IndexedDB), Zustand, PapaParse
-- 197 tests (`npm test`), typed end to end
+- 205 tests (`npm test`), typed end to end
 - One serverless function (`api/luma.ts`) that proxies only public event JSON, with the static-hosting fallback treated as a first-class path
 
 ## License & disclaimers
