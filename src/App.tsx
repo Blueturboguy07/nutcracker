@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 
+import ReportButton from './components/ReportButton'
 import Sidebar from './components/Sidebar'
 import { db, getProfile, getSettings } from './lib/db'
 import { loadActiveEventId } from './lib/localStore'
@@ -58,6 +59,7 @@ function AppShell() {
     <div className="flex min-h-screen bg-bg text-text">
       <Sidebar />
       <main className="flex-1 overflow-y-auto p-8">
+        <ReportButton />
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/people" element={<People />} />

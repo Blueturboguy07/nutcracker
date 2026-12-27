@@ -20,7 +20,7 @@ Nutcracker turns the LinkedIn data you already own into a working networking age
 ## Privacy is the architecture, not a promise
 
 - All data lives in your browser's IndexedDB. There is no server, no account, no telemetry, and no database anywhere.
-- The **only** optional network calls are (1) your own AI key to the provider you choose, and (2) public Luma event JSON through a tiny stateless proxy — never your contacts.
+- The **only** optional network calls are (1) your own AI key to the provider you choose, and (2) public Luma event JSON through a tiny stateless proxy — never your contacts; and (3) a bug report when you press Send, with what you write and pick, your email if you type it, and the technical lines that the page shows under "Also sent". A screenshot shows what is on it.
 - Export everything as JSON or erase everything, one click each, in Settings.
 
 The AGPL-3.0 license keeps it that way: anyone who hosts a modified Nutcracker must publish their changes.
